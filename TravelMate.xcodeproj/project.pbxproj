@@ -29,9 +29,22 @@
 		84A16F262F350FA400C080DB /* TravelMateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelMateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		84EF252F2F35F07800607FC2 /* Exceptions for "TravelMate" folder in "TravelMate" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Views/Untitled.swift,
+			);
+			target = 84A16F0E2F350FA200C080DB /* TravelMate */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		84A16F112F350FA200C080DB /* TravelMate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				84EF252F2F35F07800607FC2 /* Exceptions for "TravelMate" folder in "TravelMate" target */,
+			);
 			path = TravelMate;
 			sourceTree = "<group>";
 		};
